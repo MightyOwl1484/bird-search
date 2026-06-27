@@ -1,6 +1,6 @@
 # Bird Search
 
-A static, browser-based word-search game where the hidden words are common North American backyard birds. Built with plain HTML, CSS, and JavaScript (ES modules) — no framework, no build step, no backend. Deployed on GitHub Pages.
+A static, browser-based word-search game where the hidden words are common North American backyard birds. Built with plain HTML, CSS, and JavaScript (ES modules) no framework, no build step, no backend. Deployed on GitHub Pages.
 
 ## Play
 
