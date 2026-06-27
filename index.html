@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bird Search — ASCII Word Find</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Bird Search</h1>
+    <p class="tagline">Find the hidden backyard birds in the letter grid.</p>
+  </header>
+
+  <main id="app">
+    <section class="controls">
+      <div class="control-group">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="easy">Easy (12&times;12, 8 words)</option>
+          <option value="medium" selected>Medium (15&times;15, 12 words)</option>
+          <option value="hard">Hard (18&times;18, 16 words)</option>
+        </select>
+      </div>
+      <button id="newGameBtn" type="button">New Game</button>
+      <div class="control-group timer-group">
+        <span class="timer-label">Time</span>
+        <span id="timer" class="timer">00:00</span>
+        <span class="best-label">Best</span>
+        <span id="best" class="best">&mdash;</span>
+      </div>
+    </section>
+
+    <section class="play-area">
+      <div id="grid" class="grid" aria-label="Letter grid"></div>
+      <aside class="sidebar">
+        <h2>Find these birds</h2>
+        <ul id="checklist" class="checklist"></ul>
+      </aside>
+    </section>
+
+    <div id="banner" class="banner hidden" role="status" aria-live="polite"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>A static word-search game &mdash; deployed on GitHub Pages.</p>
+  </footer>
+
+  <script type="module" src="js/game.js"></script>
+</body>
+</html>
